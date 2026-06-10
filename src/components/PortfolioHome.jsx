@@ -79,17 +79,7 @@ export default function PortfolioHome() {
 
       </div>
 
-      {/* Right Side */}
-
-      <div>
-
-        <img
-          src="/IMG_7142.jpg"
-          alt="Aditya Arora"
-          className="w-48 h-64 md:w-64 md:h-80 object-cover object-left rounded-lg border-l-2 border-[#d4af37]/50 shadow-[10px_10px_30px_rgba(0,0,0,0.8)] grayscale-[10%] contrast-[115%]"
-        />
-
-      </div>
+      
 
     </div>
 
